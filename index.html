@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav>
+      <div class="left">
+        <a href="\">Corydoras</a>
+      </div>
+
+      <div class="right">
+        <a href="https://github.com/coyrdoras" target="_blank">
+          <i class="fa-brands fa-github"></i>
+          <span>Github</span>
+        </a>
+
+        <a href="https://www.instagram.com/isthatthm/" target="_blank">
+          <i class="fa-brands fa-instagram"></i>
+          <span>Instagram</span>
+        </a>
+        <a href="mailto:amiri.mahmud01@gmail.com" target="_blank">
+          <i class="fa-solid fa-envelope"></i>
+          <span>Email</span>
+        </a>
+      </div>
+    </nav>
+
+    <main>
+      <!-- SECTION 1: HERO -->
+      <section class="hero">
+        <div class="text">
+          <h2>Hi, I'm John 👋</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem ipsam assumenda est perspiciatis labore quasi, iure dignissimos, libero, omnis sint necessitatibus ad. Hic expedita eligendi
+            tenetur quisquam id quaerat alias cumque, autem voluptatem in iure ut laudantium tempora cupiditate voluptate est nemo impedit, quidem iusto, provident aperiam. Iste, repellat aperiam!
+          </p>
+
+          <div class="links">
+            <a href="#skills">
+              <i class="fa-solid fa-code"></i>
+              <span>Skills</span>
+            </a>
+
+            <a href="#testimony">
+              <i class="fa-solid fa-pen"></i>
+              <span>Testimony</span>
+            </a>
+
+            <a href="#contact">
+              <i class="fa-solid fa-envelope"></i>
+              <span>Contact</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="headshot">
+          <img src="images/benson2.webp" alt="headshot 1" />
+        </div>
+      </section>
+
+      <!-- SECTION 2: Skills -->
+      <section id="skills" class="skills">
+        <h2>Skills</h2>
+        <div class="text">
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus quia iste est earum quam facilis in necessitatibus voluptatibus voluptate quo exercitationem omnis pariatur expedita
+            veritatis incidunt.
+          </p>
+        </div>
+
+        <div class="cells">
+          <div class="cell">
+            <img src="images/python.png" alt="python" />
+            <span>Python</span>
+          </div>
+
+          <div class="cell">
+            <img src="images/html.png" alt="python" />
+            <span>HTML</span>
+          </div>
+
+          <div class="cell">
+            <img src="images/css.png" alt="python" />
+            <span>CSS</span>
+          </div>
+
+          <div class="cell">
+            <img src="images/javascript.png" alt="python" />
+            <span>JavaScript</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: Testimony -->
+      <section id="testimony" class="testimony">
+        <h2>Testimony</h2>
+        <div class="group">
+          <div class="person-details">
+            <img src="images/benson.jpg" alt="headshot 2" />
+            <p>John Doe</p>
+            <p>Lorem ipsum dolor sit amet.</p>
+          </div>
+
+          <div class="text">
+            <p>
+              Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolor, sint repudiandae ratione exercitationem saepe distinctio cumque quaerat nostrum laborum? Rem adipisci natus eos nemo
+              reprehenderit, cumque nostrum enim commodi. Eum, enim vero eveniet doloremque sed veniam. Doloremque explicabo non reprehenderit expedita! Accusamus mollitia repellendus dolorum officiis
+              libero quod deleniti cum.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: Contact -->
+      <section id="contact" class="contact">
+        <h2>Contact</h2>
+        <span id="hover">Hover me!🖐🏻</span>
+        <div class="group">
+          <div class="text">
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Repellat fugit maiores atque architecto saepe tenetur quasi reiciendis illum sint doloremque alias inventore, asperiores maxime
+            pariatur totam hic assumenda repudiandae, iusto quisquam nisi! Eaque doloremque perspiciatis minus voluptate dicta. A ratione autem dolor iure libero numquam voluptatem nobis laborum et
+            corporis.
+          </div>
+
+          <form>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required />
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required />
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" cols="30" rows="10"></textarea>
+
+            <button type="submit">Send Message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
